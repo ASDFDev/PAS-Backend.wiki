@@ -6,18 +6,25 @@ You could either read _json values_ **OR** _http response code_ passed from the 
 
 The following are the http response code passed from the server. 
 
+---
+
 Code: Error 400(Bad Request)
 
 Reason: Your POST request had insufficient values.(Server required 3 values, you gave only 1)
+
+---
 
 Code: Error 429(Too Many Requests)
 
 Reason: You had already submitted your attendance code and attempting to submit again.
 
+---
+
 Code: Error 405
 
 Reason: You are using the wrong http call to access the server.
 
+---
 Code: Success 200
 
 Reason: You have successfully submitted your attendance code.
